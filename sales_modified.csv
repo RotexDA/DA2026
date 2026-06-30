@@ -1,0 +1,1464 @@
+,order_date,name,country,channel,paymt_type,product,category,price,quantity,revenue,year,month,day
+1,12/31/2020,Branch,USA,Online,Credit Card,Glove It Women's Mod Oval Golf Glove,Golf,18.99,2,37.98,2020,Dec,Thu
+2,12/31/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Thu
+3,12/31/2020,Jensen,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Thu
+4,12/30/2020,Smith,USA,Online,Credit Card,Glove It Women's Imperial Golf Glove,Golf,18.99,2,37.98,2020,Dec,Wed
+5,12/29/2020,Patterson,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Tue
+6,12/28/2020,Nichols,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Mon
+7,12/27/2020,Potter,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Sun
+8,12/26/2020,Hopkins,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Sat
+9,12/25/2020,Middleton,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2020,Dec,Fri
+10,12/25/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Dec,Fri
+11,12/25/2020,Salas,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Fri
+12,12/24/2020,Deleon,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Dec,Thu
+13,12/23/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Dec,Wed
+14,12/22/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Dec,Tue
+15,12/21/2020,Deleon,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Dec,Mon
+16,12/20/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Dec,Sun
+17,12/20/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Sun
+18,12/20/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Sun
+19,12/19/2020,Morales,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Dec,Sat
+20,12/19/2020,Duran,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Dec,Sat
+21,12/19/2020,Smith,USA,Online,Debit Card,MAZEL Two Way Golf Putter,Golf,52.99,4,211.96,2020,Dec,Sat
+22,12/18/2020,Frank,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Dec,Fri
+23,12/18/2020,Mccormick,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Fri
+24,12/18/2020,Davenport,USA,Online,Debit Card,Taylormade Rocketballz Golf Balls,Golf,46.69,4,186.76,2020,Dec,Fri
+25,12/18/2020,Gonzalez,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Fri
+26,12/17/2020,Mason,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Thu
+27,12/17/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Dec,Thu
+28,12/17/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Thu
+29,12/17/2020,Acosta,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Dec,Thu
+30,12/17/2020,Bowman,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Thu
+31,12/17/2020,Allen,USA,Online,Credit Card,Titleist Pro V1 Golf Balls Yellow,Golf,64.99,4,259.96,2020,Dec,Thu
+32,12/16/2020,Huffman,Canada,Online,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2020,Dec,Wed
+33,12/16/2020,Smith,USA,Online,Credit Card,Men's Free TR 5.0 TB Training Shoe,Footwear,85,4,340,2020,Dec,Wed
+34,12/16/2020,Marshall,USA,Online,Credit Card,Glove It Imperial Golf Towel,Golf,14.99,4,59.96,2020,Dec,Wed
+35,12/16/2020,Burt,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Wed
+36,12/16/2020,Cote,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Wed
+37,12/15/2020,Terry,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Tue
+38,12/15/2020,Smith,Canada,In Store,Debit Card,Team Golf New England Patriots Putter Grip,Golf,52.99,5,264.95,2020,Dec,Tue
+39,12/15/2020,Griffin,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Dec,Tue
+40,12/15/2020,Abbott,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Tue
+41,12/15/2020,Cohen,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Dec,Tue
+42,12/14/2020,Harmon,Canada,In Store,Debit Card,Women's X-Tech Golf Glove Left Hand,Golf,54.85,5,274.25,2020,Dec,Mon
+43,12/14/2020,Blackwell,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Dec,Mon
+44,12/14/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Mon
+45,12/14/2020,Smith,USA,Online,Debit Card,Women's Tempo Shorts,Apparel,30,4,120,2020,Dec,Mon
+46,12/14/2020,Berg,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Mon
+47,12/14/2020,Randall,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Mon
+48,12/13/2020,Galloway,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Sun
+49,12/13/2020,Levy,Canada,In Store,Debit Card,Puma Golf Men's Flexlite Glove,Golf,14.99,5,74.95,2020,Dec,Sun
+50,12/13/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Sun
+51,12/13/2020,Wyatt,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Sun
+52,12/13/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Dec,Sun
+53,12/13/2020,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Dec,Sun
+54,12/13/2020,Pierce,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Sun
+55,12/12/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Dec,Sat
+56,12/12/2020,Hopkins,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Sat
+57,12/12/2020,Mullins,USA,Online,Debit Card,Defender Small Duffel Bag,Fitness Accessories,34.95,4,139.8,2020,Dec,Sat
+58,12/12/2020,Mccullough,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Sat
+59,12/11/2020,Thompson,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Fri
+60,12/11/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Dec,Fri
+61,12/11/2020,Nelson,USA,Online,Debit Card,NB 455 V2 Closure Running Shoe,Footwear,54.99,4,219.96,2020,Dec,Fri
+62,12/11/2020,Castaneda,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Fri
+63,12/10/2020,Hebert,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Dec,Thu
+64,12/10/2020,Haley,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Thu
+65,12/9/2020,Smith,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Dec,Wed
+66,12/8/2020,Mercado,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Dec,Tue
+67,12/8/2020,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Dec,Tue
+68,12/7/2020,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,3,255,2020,Dec,Mon
+69,12/7/2020,Campbell,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Dec,Mon
+70,12/7/2020,Weaver,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Dec,Mon
+71,12/6/2020,Hickman,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Sun
+72,12/6/2020,Leach,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Dec,Sun
+73,12/6/2020,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2020,Dec,Sun
+74,12/5/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Sat
+75,12/5/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Dec,Sat
+76,12/5/2020,Meyer,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Dec,Sat
+77,12/5/2020,Day,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Dec,Sat
+78,12/5/2020,Choi,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Dec,Sat
+79,12/4/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Dec,Fri
+80,12/4/2020,Keller,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Dec,Fri
+81,12/4/2020,Adams,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Dec,Fri
+82,12/4/2020,Kelly,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Dec,Fri
+83,12/3/2020,Deleon,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Thu
+84,12/3/2020,Sanchez,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Dec,Thu
+85,12/3/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2020,Dec,Thu
+86,12/2/2020,Hammond,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Wed
+87,12/2/2020,Newton,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Dec,Wed
+88,12/2/2020,Wilson,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Dec,Wed
+89,12/2/2020,Mullins,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2020,Dec,Wed
+90,12/1/2020,Hebert,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Dec,Tue
+91,12/1/2020,Mullins,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2020,Dec,Tue
+92,11/30/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Nov,Mon
+93,11/30/2020,Stein,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,2,170,2020,Nov,Mon
+94,11/29/2020,Summers,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Nov,Sun
+95,11/28/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Nov,Sat
+96,11/26/2020,Bird,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Thu
+97,11/23/2020,Schmidt,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Nov,Mon
+98,11/23/2020,Schmidt,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Nov,Mon
+99,11/22/2020,Blair,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Nov,Sun
+100,11/22/2020,Williams,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Nov,Sun
+101,11/19/2020,Chambers,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Thu
+102,11/18/2020,Roberts,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Wed
+103,11/18/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Nov,Wed
+104,11/17/2020,Burgess,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Tue
+105,11/17/2020,Velez,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Tue
+106,11/16/2020,Carver,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Mon
+107,11/15/2020,Sanders,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Sun
+108,11/14/2020,Gibbs,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Sat
+109,11/14/2020,Barnes,Canada,In Store,Cash,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2020,Nov,Sat
+110,11/13/2020,Luna,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Fri
+111,11/13/2020,Daniels,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Nov,Fri
+112,11/13/2020,Short,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Fri
+113,11/13/2020,Gilbert,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Fri
+114,11/12/2020,Beard,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Thu
+115,11/12/2020,Bird,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Thu
+116,11/11/2020,Potts,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2020,Nov,Wed
+117,11/10/2020,Burris,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Tue
+118,11/8/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Nov,Sun
+119,11/7/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Nov,Sat
+120,11/7/2020,Sanchez,Canada,Online,Credit Card,Women's Ignite Slide,Footwear,185,4,740,2020,Nov,Sat
+121,11/7/2020,Mcfarland,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Nov,Sat
+122,11/7/2020,Larson,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Nov,Sat
+123,11/6/2020,Summers,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Nov,Fri
+124,11/1/2020,Estes,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Nov,Sun
+125,10/25/2020,Hill,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Oct,Sun
+126,10/22/2020,Cunningham,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Oct,Thu
+127,10/17/2020,Padilla,USA,Online,Credit Card,Men's F10 TRX FG,Soccer,94.75,5,473.75,2020,Oct,Sat
+128,10/11/2020,Huffman,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Oct,Sun
+129,10/8/2020,Mclaughlin,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Oct,Thu
+130,10/8/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Oct,Thu
+131,10/7/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Oct,Wed
+132,10/6/2020,Hernandez,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Oct,Tue
+133,9/27/2020,Sexton,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2020,Sep,Sun
+134,9/23/2020,Wilkins,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Wed
+135,9/22/2020,Crawford,Canada,In Store,Credit Card,Mens HeatGear Armour Compression Mock,Apparel,27.54,1,27.54,2020,Sep,Tue
+136,9/22/2020,Dawson,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Tue
+137,9/22/2020,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Sep,Tue
+138,9/22/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Sep,Tue
+139,9/21/2020,Shepherd,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Mon
+140,9/21/2020,Mcfadden,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Mon
+141,9/21/2020,Gomez,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Sep,Mon
+142,9/20/2020,Christian,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Sun
+143,9/19/2020,Huff,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Sat
+144,9/18/2020,Owen,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Fri
+145,9/17/2020,Tate,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Thu
+146,9/16/2020,Johnston,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Wed
+147,9/15/2020,Gaines,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Tue
+148,9/14/2020,Moran,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Mon
+149,9/13/2020,Bailey,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Sun
+150,9/12/2020,Scott,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Sat
+151,9/11/2020,Witt,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Fri
+152,9/11/2020,Robbins,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Sep,Fri
+153,9/11/2020,Soto,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Sep,Fri
+154,9/8/2020,Olson,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2020,Sep,Tue
+155,9/8/2020,French,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Sep,Tue
+156,9/7/2020,Powell,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Sep,Mon
+157,9/6/2020,Stanton,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Sep,Sun
+158,9/5/2020,Spencer,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Sep,Sat
+159,9/4/2020,Wilson,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+160,9/4/2020,Roberson,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Sep,Fri
+161,9/4/2020,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+162,9/4/2020,York,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+163,9/4/2020,Chapman,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+164,9/4/2020,Sanchez,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Sep,Fri
+165,9/4/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+166,9/4/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+167,9/4/2020,Griffin,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+168,9/4/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+169,9/4/2020,Phelps,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+170,9/4/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Sep,Fri
+171,9/3/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Sep,Thu
+172,9/2/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Sep,Wed
+173,9/1/2020,Santana,Canada,In Store,Credit Card,ALPHA Heart Rate Monitor/Sport Watch,Health,199,1,199,2020,Sep,Tue
+174,8/31/2020,Garcia,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Aug,Mon
+175,8/31/2020,Potter,Canada,In Store,Credit Card,Glove It Women's Mod Oval Golf Glove,Golf,18.99,1,18.99,2020,Aug,Mon
+176,8/30/2020,Young,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Aug,Sun
+177,8/29/2020,Stone,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Aug,Sat
+178,8/28/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Aug,Fri
+179,8/26/2020,Ross,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Aug,Wed
+180,8/26/2020,Lewis,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Aug,Wed
+181,8/25/2020,Ross,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Aug,Tue
+182,8/25/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Aug,Tue
+183,8/25/2020,Andrews,USA,Online,Debit Card,Bridgestone e6 Straight Distance NFL Carolina,Golf,185,4,740,2020,Aug,Tue
+184,8/24/2020,Webb,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Aug,Mon
+185,8/24/2020,Murphy,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Aug,Mon
+186,8/24/2020,Smith,USA,Online,Debit Card,Glove It Imperial Golf Towel,Golf,14.99,4,59.96,2020,Aug,Mon
+187,8/23/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Aug,Sun
+188,8/23/2020,Smith,USA,Online,Debit Card,Glove It Women's Mod Oval Golf Glove,Golf,18.99,4,75.96,2020,Aug,Sun
+189,8/22/2020,Torres,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Aug,Sat
+190,8/22/2020,Barnett,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Aug,Sat
+191,8/22/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Aug,Sat
+192,8/21/2020,Rojas,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Aug,Fri
+193,8/21/2020,Williams,Mexico,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Aug,Fri
+194,8/20/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Aug,Thu
+195,8/19/2020,Smith,Canada,In Store,Credit Card,Team Golf Texas Longhorns Putter Grip,Golf,52.99,1,52.99,2020,Aug,Wed
+196,8/19/2020,Chambers,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Aug,Wed
+197,8/18/2020,Daniel,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2020,Aug,Tue
+198,8/18/2020,Oconnell,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Aug,Tue
+199,8/17/2020,Webb,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2020,Aug,Mon
+200,8/17/2020,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Aug,Mon
+201,8/16/2020,Delacruz,Canada,In Store,Credit Card,ADG 3 Golf Shoes,Golf,165,1,165,2020,Aug,Sun
+202,8/15/2020,Burton,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Aug,Sat
+203,8/12/2020,Lancaster,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Aug,Wed
+204,8/11/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Aug,Tue
+205,8/8/2020,Brown,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Aug,Sat
+206,8/5/2020,Morales,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Aug,Wed
+207,8/3/2020,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Aug,Mon
+208,8/2/2020,Haas,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Aug,Sun
+209,8/2/2020,Le,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Aug,Sun
+210,8/2/2020,Smith,USA,Online,Credit Card,Men's F10 TRX FG,Soccer,94.75,4,379,2020,Aug,Sun
+211,8/1/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Aug,Sat
+212,7/31/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jul,Fri
+213,7/30/2020,Jones,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jul,Thu
+214,7/29/2020,Cooper,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2020,Jul,Wed
+215,7/29/2020,Kim,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jul,Wed
+216,7/29/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jul,Wed
+217,7/28/2020,Carroll,Mexico,Online,Credit Card,MAZEL Two Way Golf Putter,Golf,52.99,5,264.95,2020,Jul,Tue
+218,7/28/2020,Lozano,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Tue
+219,7/28/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jul,Tue
+220,7/27/2020,Fuller,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jul,Mon
+221,7/27/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Mon
+222,7/27/2020,Smith,USA,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jul,Mon
+223,7/26/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jul,Sun
+224,7/26/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Sun
+225,7/25/2020,Robertson,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Jul,Sat
+226,7/24/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jul,Fri
+227,7/23/2020,Greene,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jul,Thu
+228,7/23/2020,Terrell,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jul,Thu
+229,7/22/2020,Montoya,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Jul,Wed
+230,7/18/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Sat
+231,7/18/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Sat
+232,7/18/2020,Parker,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Sat
+233,7/18/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Sat
+234,7/18/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Sat
+235,7/18/2020,Cohen,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jul,Sat
+236,7/15/2020,Mcknight,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jul,Wed
+237,7/14/2020,Sharp,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jul,Tue
+238,7/12/2020,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jul,Sun
+239,7/11/2020,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jul,Sat
+240,7/11/2020,Bates,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jul,Sat
+241,7/10/2020,Hancock,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jul,Fri
+242,7/9/2020,Carter,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jul,Thu
+243,7/2/2020,Smith,Canada,Online,Credit Card,Darn Tough Hiker Full Cushion,Outdoors,26.95,3,80.85,2020,Jul,Thu
+244,7/1/2020,Dixon,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jul,Wed
+245,6/30/2020,Bailey,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jun,Tue
+246,6/22/2020,Hernandez,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jun,Mon
+247,6/15/2020,Pham,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jun,Mon
+248,6/14/2020,Haynes,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jun,Sun
+249,6/13/2020,Bond,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jun,Sat
+250,6/13/2020,Hanson,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jun,Sat
+251,6/12/2020,Griffin,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jun,Fri
+252,6/12/2020,Ortega,Mexico,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jun,Fri
+253,6/12/2020,Rangel,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jun,Fri
+254,6/12/2020,Marquez,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jun,Fri
+255,6/11/2020,Mcfadden,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jun,Thu
+256,6/11/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jun,Thu
+257,6/10/2020,Santana,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jun,Wed
+258,6/10/2020,Mccullough,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jun,Wed
+259,6/9/2020,Foster,USA,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,2,330,2020,Jun,Tue
+260,6/4/2020,Sanchez,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jun,Thu
+261,6/3/2020,Mathis,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jun,Wed
+262,5/28/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,May,Thu
+263,5/27/2020,Sanchez,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,May,Wed
+264,5/25/2020,Smith,Canada,In Store,Credit Card,Mens HeatGear Armour Compression Mock,Apparel,27.54,1,27.54,2020,May,Mon
+265,5/25/2020,Green,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Mon
+266,5/24/2020,Elliott,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Sun
+267,5/22/2020,Alvarado,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Fri
+268,5/18/2020,Gilmore,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Mon
+269,5/17/2020,Flowers,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,May,Sun
+270,5/14/2020,Sharp,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,May,Thu
+271,5/13/2020,Vance,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,May,Wed
+272,5/11/2020,Cantu,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,May,Mon
+273,5/8/2020,Brown,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Fri
+274,5/8/2020,Reynolds,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Fri
+275,5/8/2020,Smith,Canada,In Store,Debit Card,Team Golf New England Patriots Putter Grip,Golf,52.99,5,264.95,2020,May,Fri
+276,5/7/2020,Smith,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,May,Thu
+277,5/7/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Thu
+278,5/7/2020,Deleon,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,May,Thu
+279,5/7/2020,Smith,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,May,Thu
+280,5/6/2020,Soto,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Wed
+281,5/6/2020,Williams,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,May,Wed
+282,5/6/2020,Gallegos,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,May,Wed
+283,5/5/2020,Stone,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,May,Tue
+284,5/5/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Tue
+285,5/2/2020,Eaton,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Sat
+286,5/2/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,May,Sat
+287,5/2/2020,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,May,Sat
+288,4/26/2020,Meyer,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2020,Apr,Sun
+289,4/25/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2020,Apr,Sat
+290,4/25/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2020,Apr,Sat
+291,4/23/2020,Carter,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Apr,Thu
+292,4/22/2020,Cunningham,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Apr,Wed
+293,4/22/2020,Dalton,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Apr,Wed
+294,4/20/2020,Sanchez,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Apr,Mon
+295,4/19/2020,Richmond,Canada,Online,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2020,Apr,Sun
+296,4/19/2020,Gillespie,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Apr,Sun
+297,4/18/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Apr,Sat
+298,4/18/2020,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Apr,Sat
+299,4/18/2020,Farmer,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Apr,Sat
+300,4/16/2020,Mitchell,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Apr,Thu
+301,4/14/2020,Giles,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Apr,Tue
+302,4/6/2020,Bauer,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Apr,Mon
+303,4/6/2020,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Apr,Mon
+304,4/3/2020,Lara,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Apr,Fri
+305,4/3/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Apr,Fri
+306,4/2/2020,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Apr,Thu
+307,3/29/2020,Hodges,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2020,Mar,Sun
+308,3/28/2020,Phillips,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Mar,Sat
+309,3/27/2020,Phillips,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Mar,Fri
+310,3/26/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Mar,Thu
+311,3/25/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Mar,Wed
+312,3/24/2020,Carroll,Mexico,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Mar,Tue
+313,3/23/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Mar,Mon
+314,3/23/2020,Riggs,Canada,Online,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2020,Mar,Mon
+315,3/22/2020,Meyer,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Sun
+316,3/22/2020,Riley,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Sun
+317,3/22/2020,Hughes,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Mar,Sun
+318,3/22/2020,Williams,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Sun
+319,3/21/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Sat
+320,3/21/2020,Mitchell,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Sat
+321,3/21/2020,Smith,Canada,Online,Credit Card,Women's Ignite PIP VI Slide,Footwear,185,4,740,2020,Mar,Sat
+322,3/20/2020,Reeves,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Fri
+323,3/20/2020,Saunders,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Mar,Fri
+324,3/20/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Fri
+325,3/19/2020,Richmond,Canada,Online,Credit Card,Team Golf St. Louis Cardinals Putter Grip,Golf,52.99,4,211.96,2020,Mar,Thu
+326,3/19/2020,Small,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Thu
+327,3/17/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Mar,Tue
+328,3/16/2020,Mitchell,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Mar,Mon
+329,3/16/2020,Frazier,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Mar,Mon
+330,3/16/2020,Simon,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Mar,Mon
+331,3/13/2020,Rios,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Mar,Fri
+332,3/13/2020,Hendricks,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Mar,Fri
+333,3/12/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Mar,Thu
+334,3/12/2020,Fowler,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Mar,Thu
+335,3/11/2020,Morgan,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Mar,Wed
+336,3/11/2020,Hart,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Mar,Wed
+337,3/10/2020,Kelly,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Mar,Tue
+338,2/27/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Feb,Thu
+339,2/26/2020,Montoya,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Feb,Wed
+340,2/25/2020,Crawford,Canada,In Store,Debit Card,Kids' F5 FG Soccer Cleat,Soccer,34.95,5,174.75,2020,Feb,Tue
+341,2/24/2020,Brady,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Feb,Mon
+342,2/23/2020,Warner,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Feb,Sun
+343,2/23/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Sun
+344,2/22/2020,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Feb,Sat
+345,2/22/2020,Guerra,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Feb,Sat
+346,2/22/2020,Gallagher,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Feb,Sat
+347,2/22/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Feb,Sat
+348,2/21/2020,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Feb,Fri
+349,2/20/2020,Taylor,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Feb,Thu
+350,2/20/2020,Dalton,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Thu
+351,2/19/2020,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Feb,Wed
+352,2/18/2020,Luna,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Feb,Tue
+353,2/17/2020,Villa,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Feb,Mon
+354,2/17/2020,Johnson,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Mon
+355,2/15/2020,Smith,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Feb,Sat
+356,2/15/2020,Farrell,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Feb,Sat
+357,2/14/2020,Chang,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Fri
+358,2/13/2020,Warren,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Thu
+359,2/13/2020,Whitney,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Feb,Thu
+360,2/13/2020,Tate,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Thu
+361,2/12/2020,Clay,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Wed
+362,2/12/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Wed
+363,2/11/2020,Levy,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Tue
+364,2/11/2020,Moreno,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Tue
+365,2/11/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Tue
+366,2/11/2020,West,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2020,Feb,Tue
+367,2/11/2020,Russell,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Tue
+368,2/11/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Tue
+369,2/11/2020,Chung,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Tue
+370,2/10/2020,Lee,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Mon
+371,2/9/2020,Wheeler,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Sun
+372,2/8/2020,Franklin,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Sat
+373,2/7/2020,Holmes,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Fri
+374,2/6/2020,Kennedy,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Thu
+375,2/5/2020,Haley,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Wed
+376,2/4/2020,Mack,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Tue
+377,2/4/2020,Mccormick,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2020,Feb,Tue
+378,2/3/2020,Mccormick,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2020,Feb,Mon
+379,2/3/2020,Key,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,3,495,2020,Feb,Mon
+380,2/3/2020,Cherry,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Mon
+381,2/3/2020,Armstrong,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Mon
+382,2/2/2020,Shelton,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Feb,Sun
+383,2/2/2020,Lawson,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Feb,Sun
+384,2/2/2020,Duran,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Feb,Sun
+385,2/2/2020,Gordon,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Sun
+386,2/2/2020,Huffman,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Sun
+387,2/1/2020,Casey,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Feb,Sat
+388,2/1/2020,Gilbert,Mexico,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Sat
+389,2/1/2020,Johnson,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Feb,Sat
+390,2/1/2020,Blair,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Sat
+391,2/1/2020,Joyce,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Feb,Sat
+392,1/31/2020,Holloway,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+393,1/31/2020,Potter,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+394,1/31/2020,Jackson,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Fri
+395,1/31/2020,Crawford,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Fri
+396,1/31/2020,King,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+397,1/31/2020,Daniel,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Fri
+398,1/31/2020,Noel,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+399,1/31/2020,Smith,USA,Online,Credit Card,Defender Small Duffel Bag,Fitness Accessories,34.95,5,174.75,2020,Jan,Fri
+400,1/30/2020,Williams,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Thu
+401,1/30/2020,Daugherty,Canada,In Store,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2020,Jan,Thu
+402,1/30/2020,Evans,Canada,In Store,Debit Card,Men's F10 TRX FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+403,1/30/2020,Bailey,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Thu
+404,1/30/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Thu
+405,1/30/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Thu
+406,1/30/2020,Hill,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Thu
+407,1/30/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Thu
+408,1/30/2020,Mullins,USA,Online,Credit Card,Defender Small Duffel Bag,Fitness Accessories,34.95,5,174.75,2020,Jan,Thu
+409,1/30/2020,Beck,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Thu
+410,1/30/2020,Morales,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Thu
+411,1/30/2020,Green,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+412,1/29/2020,Hoffman,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Wed
+413,1/29/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+414,1/29/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+415,1/29/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+416,1/29/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Wed
+417,1/29/2020,Jacobs,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Wed
+418,1/29/2020,Casey,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+419,1/29/2020,Watkins,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Wed
+420,1/29/2020,Watkins,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+421,1/29/2020,Watkins,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+422,1/29/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Wed
+423,1/29/2020,Martin,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+424,1/29/2020,Martin,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+425,1/29/2020,Gilbert,Mexico,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+426,1/29/2020,Villegas,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Wed
+427,1/29/2020,Russell,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Wed
+428,1/29/2020,Gallegos,USA,Online,Credit Card,Titleist Pro V1x High Numbers Golf Balls,Golf,46.69,2,93.38,2020,Jan,Wed
+429,1/29/2020,Anderson,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+430,1/29/2020,Boyle,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Wed
+431,1/29/2020,Collins,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2020,Jan,Wed
+432,1/29/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Wed
+433,1/29/2020,Wu,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Wed
+434,1/29/2020,Hood,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Wed
+435,1/29/2020,Smith,USA,Online,Credit Card,Training Mask,Cardio Equipment,40.89,4,163.56,2020,Jan,Wed
+436,1/28/2020,Smith,Canada,In Store,Debit Card,Team Golf Texas Longhorns Putter Grip,Golf,52.99,5,264.95,2020,Jan,Tue
+437,1/28/2020,Shelton,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Tue
+438,1/28/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Tue
+439,1/28/2020,Browning,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Jan,Tue
+440,1/28/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Tue
+441,1/28/2020,Ward,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Tue
+442,1/28/2020,Pham,Canada,In Store,Debit Card,MAZEL Two Way Golf Putter,Golf,52.99,5,264.95,2020,Jan,Tue
+443,1/28/2020,Avila,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Tue
+444,1/28/2020,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,3,255,2020,Jan,Tue
+445,1/28/2020,Bryan,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Tue
+446,1/28/2020,Martin,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,2,170,2020,Jan,Tue
+447,1/28/2020,Arnold,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Tue
+448,1/28/2020,Arnold,USA,Online,Debit Card,Glove It Women's Imperial Golf Glove,Golf,18.99,4,75.96,2020,Jan,Tue
+449,1/28/2020,Roman,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2020,Jan,Tue
+450,1/28/2020,Sweeney,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2020,Jan,Tue
+451,1/28/2020,James,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2020,Jan,Tue
+452,1/28/2020,Merritt,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Tue
+453,1/28/2020,Kramer,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Tue
+454,1/28/2020,Ortiz,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Tue
+455,1/28/2020,Stokes,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Tue
+456,1/28/2020,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Tue
+457,1/27/2020,Hendricks,Canada,In Store,Credit Card,Sport Headphones with Wireless Bluetooth,Headphones,78.89,1,78.89,2020,Jan,Mon
+458,1/27/2020,Ewing,Canada,In Store,Credit Card,Sport Headphones with Wireless Bluetooth,Headphones,78.89,1,78.89,2020,Jan,Mon
+459,1/27/2020,Ashley,Canada,In Store,Credit Card,Sport Headphones with Wireless Bluetooth,Headphones,78.89,1,78.89,2020,Jan,Mon
+460,1/27/2020,Cantu,Canada,In Store,Credit Card,Sport Headphones with Wireless Bluetooth,Headphones,78.89,1,78.89,2020,Jan,Mon
+461,1/27/2020,Vasquez,Canada,In Store,Credit Card,Sport Headphones with Wireless Bluetooth,Headphones,78.89,1,78.89,2020,Jan,Mon
+462,1/27/2020,Moses,Canada,In Store,Credit Card,Sport Headphones with Wireless Bluetooth,Headphones,78.89,1,78.89,2020,Jan,Mon
+463,1/27/2020,Horton,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Mon
+464,1/27/2020,Mcdonald,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Mon
+465,1/27/2020,Beard,Canada,In Store,Debit Card,Men's Deutschland Weltmeister Winners Bl,Soccer,30,5,150,2020,Jan,Mon
+466,1/27/2020,Oconnell,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Mon
+467,1/27/2020,Jackson,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Mon
+468,1/27/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Mon
+469,1/27/2020,Riley,Canada,In Store,Debit Card,Team Golf San Francisco Giants Putter Grip,Golf,52.99,5,264.95,2020,Jan,Mon
+470,1/27/2020,Colon,Canada,In Store,Credit Card,Hiking Survival Guide,Books ,12.89,1,12.89,2020,Jan,Mon
+471,1/27/2020,Flowers,Canada,In Store,Credit Card,Hiking Survival Guide,Books ,12.89,1,12.89,2020,Jan,Mon
+472,1/27/2020,Cline,Canada,In Store,Credit Card,Hiking Survival Guide,Books ,12.89,1,12.89,2020,Jan,Mon
+473,1/27/2020,Robles,Canada,In Store,Credit Card,Hiking Survival Guide,Books ,12.89,1,12.89,2020,Jan,Mon
+474,1/27/2020,Hunt,Canada,In Store,Credit Card,Motorcycle Riding Glasses Goggle Kit,Goggles,25.99,1,25.99,2020,Jan,Mon
+475,1/27/2020,Bray,Canada,In Store,Credit Card,Motorcycle Riding Glasses Goggle Kit,Goggles,25.99,1,25.99,2020,Jan,Mon
+476,1/27/2020,Deleon,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Mon
+477,1/27/2020,Leach,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2020,Jan,Mon
+478,1/27/2020,Beck,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,2,170,2020,Jan,Mon
+479,1/27/2020,Wooten,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Mon
+480,1/27/2020,Daniel,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Mon
+481,1/27/2020,Mcfadden,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Mon
+482,1/27/2020,Powell,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Mon
+483,1/27/2020,Ortega,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Mon
+484,1/27/2020,Shaffer,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Mon
+485,1/27/2020,Clark,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Mon
+486,1/27/2020,Acosta,USA,Online,Debit Card,NB 455 V2 Closure Running Shoe,Footwear,54.99,4,219.96,2020,Jan,Mon
+487,1/26/2020,Vincent,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Sun
+488,1/26/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+489,1/26/2020,Mcgrath,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Sun
+490,1/26/2020,Jenkins,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Sun
+491,1/26/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+492,1/26/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+493,1/26/2020,Camacho,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+494,1/26/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sun
+495,1/26/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sun
+496,1/26/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sun
+497,1/26/2020,Tyler,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+498,1/26/2020,Justice,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2020,Jan,Sun
+499,1/26/2020,Richmond,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Sun
+500,1/26/2020,Ingram,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Sun
+501,1/26/2020,Mcdowell,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,2,170,2020,Jan,Sun
+502,1/26/2020,Buchanan,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2020,Jan,Sun
+503,1/26/2020,Crawford,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Sun
+504,1/26/2020,Miller,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Sun
+505,1/25/2020,Weber,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+506,1/25/2020,Browning,Canada,In Store,Debit Card,Youth Black/Red Away Match Jersey,Soccer,70,5,350,2020,Jan,Sat
+507,1/25/2020,Todd,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+508,1/25/2020,Coleman,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Jan,Sat
+509,1/25/2020,Pham,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Sat
+510,1/25/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2020,Jan,Sat
+511,1/25/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2020,Jan,Sat
+512,1/25/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+513,1/25/2020,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Sat
+514,1/25/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+515,1/25/2020,Fisher,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+516,1/25/2020,Erickson,USA,Online,Debit Card,Team Golf Texas Longhorns Putter Grip,Golf,52.99,2,105.98,2020,Jan,Sat
+517,1/25/2020,Hammond,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Sat
+518,1/25/2020,Murphy,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Sat
+519,1/25/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+520,1/25/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+521,1/25/2020,Wilder,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+522,1/24/2020,Benson,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+523,1/24/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+524,1/24/2020,Lopez,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Fri
+525,1/24/2020,Valdez,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+526,1/24/2020,Williams,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Fri
+527,1/24/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Fri
+528,1/24/2020,Sanchez,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+529,1/24/2020,Sanchez,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+530,1/24/2020,Pickett,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+531,1/24/2020,Hickman,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+532,1/24/2020,Johnson,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Fri
+533,1/24/2020,Johnson,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Fri
+534,1/24/2020,Murphy,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Fri
+535,1/24/2020,Horn,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Fri
+536,1/24/2020,Lopez,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Fri
+537,1/24/2020,Smith,USA,Online,Debit Card,Men's Germany Black Crest Away Tee,Apparel,25,2,50,2020,Jan,Fri
+538,1/24/2020,Patterson,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Fri
+539,1/24/2020,Gray,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Fri
+540,1/23/2020,Mcpherson,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Thu
+541,1/23/2020,Fischer,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Thu
+542,1/23/2020,Wolfe,Canada,In Store,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2020,Jan,Thu
+543,1/23/2020,Santiago,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Thu
+544,1/23/2020,Thomas,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Thu
+545,1/23/2020,Thomas,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Thu
+546,1/23/2020,Butler,Canada,In Store,Cash,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Thu
+547,1/23/2020,Green,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Thu
+548,1/23/2020,Mccoy,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Thu
+549,1/23/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+550,1/23/2020,Parsons,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Thu
+551,1/23/2020,Buckley,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Thu
+552,1/23/2020,Bolton,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Thu
+553,1/23/2020,Murphy,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+554,1/23/2020,Moore,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+555,1/23/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Thu
+556,1/23/2020,Moody,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+557,1/23/2020,Rush,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Thu
+558,1/23/2020,Rodgers,USA,Online,Credit Card,Youth Black/Red Away Match Jersey,Soccer,70,2,140,2020,Jan,Thu
+559,1/23/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Thu
+560,1/23/2020,Smith,USA,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Thu
+561,1/23/2020,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Thu
+562,1/22/2020,Mclaughli,Canada,In Store,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2020,Jan,Wed
+563,1/22/2020,Smith,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Jan,Wed
+564,1/22/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+565,1/22/2020,Parker,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Jan,Wed
+566,1/22/2020,Smith,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Wed
+567,1/22/2020,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Wed
+568,1/22/2020,Trujillo,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Wed
+569,1/22/2020,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Wed
+570,1/22/2020,White,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2020,Jan,Wed
+571,1/22/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Wed
+572,1/22/2020,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Wed
+573,1/22/2020,Stanley,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,2,170,2020,Jan,Wed
+574,1/22/2020,Summers,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Wed
+575,1/22/2020,Jimenez,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Wed
+576,1/22/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Wed
+577,1/22/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Wed
+578,1/22/2020,Allen,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Wed
+579,1/22/2020,Burns,USA,Online,Debit Card,Women's Ignite PIP VI Slide,Footwear,185,4,740,2020,Jan,Wed
+580,1/22/2020,Vega,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Wed
+581,1/22/2020,Cooper,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Wed
+582,1/21/2020,Davenport,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Tue
+583,1/21/2020,Kim,Canada,In Store,Debit Card,Boys' Team Digi Jammer,Swimwear,165,5,825,2020,Jan,Tue
+584,1/21/2020,Green,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Tue
+585,1/21/2020,Williams,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Jan,Tue
+586,1/21/2020,Fields,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2020,Jan,Tue
+587,1/21/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Tue
+588,1/21/2020,Bruce,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Tue
+589,1/21/2020,Walker,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Tue
+590,1/21/2020,Smith,USA,Online,Debit Card,Glove It Imperial Golf Towel,Golf,14.99,2,29.98,2020,Jan,Tue
+591,1/21/2020,Carter,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2020,Jan,Tue
+592,1/21/2020,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Tue
+593,1/21/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Tue
+594,1/21/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Tue
+595,1/21/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Tue
+596,1/20/2020,Marsh,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2020,Jan,Mon
+597,1/20/2020,Webster,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Mon
+598,1/20/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Mon
+599,1/20/2020,Ward,Canada,In Store,Cash,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Mon
+600,1/20/2020,Cruz,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Mon
+601,1/20/2020,Martinez,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Mon
+602,1/20/2020,Nelson,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2020,Jan,Mon
+603,1/20/2020,Noel,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2020,Jan,Mon
+604,1/20/2020,Sanchez,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Mon
+605,1/20/2020,Fleming,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Mon
+606,1/20/2020,Stein,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Mon
+607,1/20/2020,Li,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Mon
+608,1/20/2020,Morrow,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2020,Jan,Mon
+609,1/20/2020,Pierce,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Mon
+610,1/19/2020,Horton,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+611,1/19/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Sun
+612,1/19/2020,Rodriguez,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Sun
+613,1/19/2020,Maddox,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+614,1/19/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+615,1/19/2020,Blake,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2020,Jan,Sun
+616,1/19/2020,Small,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+617,1/19/2020,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Sun
+618,1/19/2020,Smith,Canada,Online,Credit Card,Boys' Team Digi Jammer,Swimwear,165,5,825,2020,Jan,Sun
+619,1/19/2020,Riddle,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sun
+620,1/19/2020,Wilson,USA,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,2,330,2020,Jan,Sun
+621,1/19/2020,Jenkins,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+622,1/19/2020,Williamson,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sun
+623,1/19/2020,Phillips,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sun
+624,1/19/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sun
+625,1/19/2020,Zimmerman,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+626,1/19/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sun
+627,1/18/2020,Donovan,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+628,1/18/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Sat
+629,1/18/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+630,1/18/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Sat
+631,1/18/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Sat
+632,1/18/2020,Martinez,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+633,1/18/2020,Jenkins,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+634,1/18/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Sat
+635,1/18/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Sat
+636,1/18/2020,Forbes,Canada,Online,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2020,Jan,Sat
+637,1/18/2020,Aguilar,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+638,1/18/2020,Anderson,Mexico,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Sat
+639,1/18/2020,Sanders,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sat
+640,1/18/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sat
+641,1/18/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sat
+642,1/18/2020,Smith,USA,Online,Debit Card,Glove It Women's Imperial Golf Glove,Golf,18.99,4,75.96,2020,Jan,Sat
+643,1/18/2020,Rivas,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+644,1/18/2020,Ali,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Sat
+645,1/17/2020,Browning,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Fri
+646,1/17/2020,Smith,Canada,In Store,Credit Card,Men's F10 TRX FG,Soccer,94.75,1,94.75,2020,Jan,Fri
+647,1/17/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+648,1/17/2020,Wolf,Canada,In Store,Debit Card,Taylormade Rocketballz Golf Balls,Golf,46.69,5,233.45,2020,Jan,Fri
+649,1/17/2020,Bennett,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Fri
+650,1/17/2020,Nielsen,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Fri
+651,1/17/2020,Holmes,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+652,1/17/2020,Barnes,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2020,Jan,Fri
+653,1/17/2020,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Fri
+654,1/17/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+655,1/17/2020,Olson,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Fri
+656,1/17/2020,Green,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+657,1/17/2020,Chung,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Fri
+658,1/17/2020,Melton,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+659,1/16/2020,Dunn,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Thu
+660,1/16/2020,Jones,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Thu
+661,1/16/2020,Rodriguez,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Thu
+662,1/16/2020,Pena,Canada,Online,Credit Card,Hiking Survival Guide,Books ,12.89,1,12.89,2020,Jan,Thu
+663,1/16/2020,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Thu
+664,1/16/2020,Williamson,USA,Online,Debit Card,Glove It Women's Imperial Golf Glove,Golf,18.99,2,37.98,2020,Jan,Thu
+665,1/16/2020,Mclaughlin,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+666,1/16/2020,Fischer,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+667,1/16/2020,Hancock,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+668,1/16/2020,Garrett,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Thu
+669,1/16/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+670,1/15/2020,Stone,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Wed
+671,1/15/2020,Stone,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Wed
+672,1/15/2020,Hammond,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Wed
+673,1/15/2020,Smith,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2020,Jan,Wed
+674,1/15/2020,Sheppard,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Wed
+675,1/15/2020,Smith,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Wed
+676,1/15/2020,Sparks,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Wed
+677,1/15/2020,Burton,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Wed
+678,1/15/2020,Burton,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Wed
+679,1/15/2020,Joyce,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Wed
+680,1/15/2020,Smith,Canada,Online,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Wed
+681,1/15/2020,Smith,Canada,Online,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Wed
+682,1/15/2020,Woodward,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Wed
+683,1/15/2020,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Wed
+684,1/15/2020,Kim,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Wed
+685,1/15/2020,Smith,USA,Online,Credit Card,Women's Ignite PIP VI Slide,Footwear,185,5,925,2020,Jan,Wed
+686,1/15/2020,Wilson,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Wed
+687,1/15/2020,Mcdonald,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Wed
+688,1/15/2020,Miller,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Wed
+689,1/14/2020,French,Canada,In Store,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2020,Jan,Tue
+690,1/14/2020,Garcia,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Tue
+691,1/14/2020,Simon,Canada,In Store,Credit Card,Power Tower Workout Pull Up & Dip Station,Strength Training,209.99,1,209.99,2020,Jan,Tue
+692,1/14/2020,Myers,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Tue
+693,1/14/2020,Myers,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Tue
+694,1/14/2020,Myers,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Tue
+695,1/14/2020,Ramos,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Tue
+696,1/14/2020,Riley,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Tue
+697,1/14/2020,Rose,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Tue
+698,1/14/2020,Roth,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Tue
+699,1/14/2020,Rhodes,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Tue
+700,1/14/2020,Atkinson,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Tue
+701,1/14/2020,Atkinson,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Tue
+702,1/14/2020,Shepherd,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Tue
+703,1/14/2020,Nelson,USA,Online,Debit Card,NB 455 V2 Closure Running Shoe,Footwear,54.99,5,274.95,2020,Jan,Tue
+704,1/14/2020,Jackson,USA,Online,Debit Card,Team Golf San Francisco Giants Putter Grip,Golf,52.99,2,105.98,2020,Jan,Tue
+705,1/14/2020,Green,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Tue
+706,1/13/2020,Smith,Canada,In Store,Credit Card,NB 455 V2 Closure Running Shoe,Footwear,54.99,1,54.99,2020,Jan,Mon
+707,1/13/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Mon
+708,1/13/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Mon
+709,1/13/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Mon
+710,1/13/2020,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Mon
+711,1/13/2020,Steele,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Mon
+712,1/13/2020,Gardner,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2020,Jan,Mon
+713,1/13/2020,Small,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Mon
+714,1/13/2020,Young,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Mon
+715,1/13/2020,Lawrence,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Mon
+716,1/13/2020,Andrews,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Mon
+717,1/13/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Mon
+718,1/13/2020,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Mon
+719,1/12/2020,Jensen,Canada,In Store,Cash,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2020,Jan,Sun
+720,1/12/2020,Santos,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+721,1/12/2020,Higgins,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+722,1/12/2020,Parks,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+723,1/12/2020,Grant,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+724,1/12/2020,Marshall,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Sun
+725,1/12/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Sun
+726,1/12/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+727,1/12/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+728,1/12/2020,Simmons,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2020,Jan,Sun
+729,1/12/2020,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2020,Jan,Sun
+730,1/12/2020,Key,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+731,1/12/2020,Daugherty,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+732,1/12/2020,Sharpe,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+733,1/12/2020,Holt,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+734,1/12/2020,Albert,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+735,1/12/2020,Mayo,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+736,1/12/2020,Gay,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+737,1/12/2020,Woodward,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+738,1/12/2020,Holmes,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+739,1/12/2020,Houston,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+740,1/12/2020,Clark,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+741,1/12/2020,Mckinney,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+742,1/12/2020,Spencer,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+743,1/12/2020,Walters,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+744,1/12/2020,Middleton,Mexico,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+745,1/12/2020,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Sun
+746,1/12/2020,Pennington,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+747,1/12/2020,Terrell,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+748,1/12/2020,Dunn,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+749,1/12/2020,Robinson,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+750,1/12/2020,Morrison,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+751,1/12/2020,Ryan,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sun
+752,1/12/2020,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Sun
+753,1/12/2020,Nichols,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+754,1/12/2020,Wood,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+755,1/12/2020,Lindsay,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+756,1/12/2020,Williams,USA,Online,Debit Card,Men's F10 TRX FG,Soccer,94.75,4,379,2020,Jan,Sun
+757,1/12/2020,Sandoval,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+758,1/12/2020,Nolan,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+759,1/12/2020,Mcneil,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+760,1/12/2020,Wheeler,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+761,1/12/2020,Grant,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+762,1/12/2020,Mitchell,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+763,1/12/2020,Holmes,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Sun
+764,1/12/2020,Larson,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+765,1/12/2020,Mcfarland,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+766,1/12/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+767,1/12/2020,Stevens,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+768,1/12/2020,Garrison,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+769,1/12/2020,Prince,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+770,1/12/2020,Goff,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+771,1/12/2020,Smith,USA,Online,Debit Card,Bridgestone e6 Straight Distance Balls,Golf,185,4,740,2020,Jan,Sun
+772,1/12/2020,Lara,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+773,1/12/2020,Shaffer,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+774,1/12/2020,Manning,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+775,1/12/2020,Padilla,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+776,1/12/2020,Smith,USA,Online,Credit Card,Women's Ignite PIP VI Slide,Footwear,185,5,925,2020,Jan,Sun
+777,1/12/2020,Boyle,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+778,1/12/2020,Sanford,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sun
+779,1/11/2020,Massey,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+780,1/11/2020,Cohen,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+781,1/11/2020,Rocha,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+782,1/11/2020,Hood,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+783,1/11/2020,Morrison,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Sat
+784,1/11/2020,Coffey,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Sat
+785,1/11/2020,James,Canada,In Store,Cash,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Sat
+786,1/11/2020,Padilla,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2020,Jan,Sat
+787,1/11/2020,Medina,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+788,1/11/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+789,1/11/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+790,1/11/2020,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Sat
+791,1/11/2020,Kennedy,Canada,In Store,Credit Card,ADG 3 Golf Shoes,Golf,165,1,165,2020,Jan,Sat
+792,1/11/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+793,1/11/2020,Mcneil,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+794,1/11/2020,Mcneil,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2020,Jan,Sat
+795,1/11/2020,Glass,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+796,1/11/2020,Barlow,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+797,1/11/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Sat
+798,1/11/2020,Tanner,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+799,1/11/2020,Tyson,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+800,1/11/2020,Stein,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+801,1/11/2020,Hester,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+802,1/11/2020,Pennington,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2020,Jan,Sat
+803,1/11/2020,Huff,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+804,1/11/2020,Hendricks,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+805,1/11/2020,Whitehead,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+806,1/11/2020,Friedman,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+807,1/11/2020,Hayes,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+808,1/11/2020,Castillo,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Sat
+809,1/11/2020,Rodgers,USA,Online,Debit Card,Men's Tech II T-Shirt,Lacrosse,52.99,4,211.96,2020,Jan,Sat
+810,1/11/2020,Wyatt,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+811,1/11/2020,Fowler,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+812,1/11/2020,Hale,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+813,1/11/2020,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Sat
+814,1/11/2020,Rangel,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Sat
+815,1/11/2020,Howard,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+816,1/11/2020,Mcmahon,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+817,1/11/2020,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+818,1/11/2020,Porter,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+819,1/11/2020,Suarez,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+820,1/10/2020,Greene,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+821,1/10/2020,Moody,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+822,1/10/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+823,1/10/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+824,1/10/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2020,Jan,Fri
+825,1/10/2020,Wang,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+826,1/10/2020,Stafford,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+827,1/10/2020,Smith,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,3,495,2020,Jan,Fri
+828,1/10/2020,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Fri
+829,1/10/2020,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Fri
+830,1/10/2020,Peck,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+831,1/10/2020,Dorsey,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2020,Jan,Fri
+832,1/10/2020,Browning,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+833,1/10/2020,Matthews,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2020,Jan,Fri
+834,1/10/2020,Pratt,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+835,1/10/2020,Fisher,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+836,1/9/2020,Warner,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+837,1/8/2020,Brown,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+838,1/7/2020,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Tue
+839,1/7/2020,Cruz,Canada,Online,Credit Card,Team Golf St. Louis Cardinals Putter Grip,Golf,52.99,4,211.96,2020,Jan,Tue
+840,1/7/2020,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2020,Jan,Tue
+841,1/6/2020,Levy,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Mon
+842,1/6/2020,Young,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Mon
+843,1/5/2020,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sun
+844,1/5/2020,Marshall,Canada,In Store,Cash,Schwinn Comfort Bike Seat,Biking,80,1,80,2020,Jan,Sun
+845,1/4/2020,Watts,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2020,Jan,Sat
+846,1/4/2020,Morrison,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2020,Jan,Sat
+847,1/4/2020,Calderon,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+848,1/4/2020,Smith,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Sat
+849,1/4/2020,Carter,USA,Online,Credit Card,Bridgestone e6 Straight Distance Balls,Golf,185,2,370,2020,Jan,Sat
+850,1/3/2020,Bray,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+851,1/3/2020,Delacruz,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2020,Jan,Fri
+852,1/2/2020,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2020,Jan,Thu
+853,1/2/2020,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2020,Jan,Thu
+854,1/1/2020,Austin,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2020,Jan,Wed
+855,12/30/2019,Francis,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Mon
+856,12/29/2019,Webster,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sun
+857,12/29/2019,Leon,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sun
+858,12/28/2019,Sharpe,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sat
+859,12/27/2019,Walsh,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Fri
+860,12/26/2019,Mejia,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Thu
+861,12/26/2019,Smith,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Dec,Thu
+862,12/26/2019,Koch,USA,Online,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2019,Dec,Thu
+863,12/25/2019,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Dec,Wed
+864,12/25/2019,Hendricks,Canada,Online,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2019,Dec,Wed
+865,12/24/2019,Hammond,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Dec,Tue
+866,12/24/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2019,Dec,Tue
+867,12/24/2019,Sears,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Tue
+868,12/23/2019,Garcia,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Dec,Mon
+869,12/22/2019,Smith,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Dec,Sun
+870,12/22/2019,Callahan,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sun
+871,12/21/2019,Davenport,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sat
+872,12/20/2019,Bayes,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Fri
+873,12/20/2019,Boyd,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Dec,Fri
+874,12/19/2019,Romero,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Thu
+875,12/19/2019,Wade,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Dec,Thu
+876,12/19/2019,Bright,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Thu
+877,12/18/2019,Wolf,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Wed
+878,12/17/2019,Cooley,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Tue
+879,12/17/2019,Ward,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2019,Dec,Tue
+880,12/16/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Dec,Mon
+881,12/16/2019,Kelley,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Mon
+882,12/15/2019,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Dec,Sun
+883,12/15/2019,Blankenship,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sun
+884,12/14/2019,Powell,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sat
+885,12/14/2019,Golden,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2019,Dec,Sat
+886,12/14/2019,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Dec,Sat
+887,12/13/2019,Mullins,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Dec,Fri
+888,12/12/2019,Johnson,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Dec,Thu
+889,12/12/2019,Myers,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Dec,Thu
+890,12/12/2019,Wright,USA,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Dec,Thu
+891,12/12/2019,Mcknight,USA,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Dec,Thu
+892,12/10/2019,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Dec,Tue
+893,12/9/2019,Smith,USA,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Dec,Mon
+894,12/8/2019,Nelson,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2019,Dec,Sun
+895,12/8/2019,Huffman,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sun
+896,12/8/2019,Bolton,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Sun
+897,12/7/2019,Pennington,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2019,Dec,Sat
+898,12/6/2019,Johnston,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2019,Dec,Fri
+899,12/6/2019,Mann,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2019,Dec,Fri
+900,12/5/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Dec,Thu
+901,12/3/2019,Sweet,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Dec,Tue
+902,12/3/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Dec,Tue
+903,12/3/2019,Anthony,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Dec,Tue
+904,11/29/2019,Kim,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+905,11/29/2019,Byrd,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+906,11/29/2019,Beard,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+907,11/29/2019,Hall,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+908,11/29/2019,Horn,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+909,11/29/2019,Acosta,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+910,11/29/2019,Summers,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+911,11/29/2019,Rowland,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+912,11/29/2019,Rutledge,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+913,11/27/2019,Moreno,USA,Online,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2019,Nov,Wed
+914,11/24/2019,Terrell,USA,Online,Credit Card,Cycling Jersey Men Summer Short Sleeve,Biking,27.97,1,27.97,2019,Nov,Sun
+915,11/8/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Nov,Fri
+916,11/7/2019,Nelson,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,3,255,2019,Nov,Thu
+917,11/7/2019,Rodriguez,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Nov,Thu
+918,11/6/2019,Black,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Nov,Wed
+919,11/6/2019,Phillips,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Nov,Wed
+920,11/5/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Nov,Tue
+921,11/4/2019,King,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Mon
+922,11/4/2019,Stokes,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Nov,Mon
+923,11/4/2019,Harper,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Nov,Mon
+924,11/3/2019,Jarvis,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Nov,Sun
+925,11/3/2019,Barr,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Nov,Sun
+926,11/3/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Nov,Sun
+927,11/3/2019,Hewitt,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Sun
+928,11/2/2019,Rosa,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Sat
+929,11/1/2019,Martin,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Nov,Fri
+930,11/1/2019,Wiley,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Nov,Fri
+931,11/1/2019,Rivera,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2019,Nov,Fri
+932,10/31/2019,Pruitt,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Thu
+933,10/30/2019,Jacobs,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Wed
+934,10/30/2019,Contreras,Canada,In Store,Credit Card,Dell Laptop,Computers,1650,1,1650,2019,Oct,Wed
+935,10/30/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Oct,Wed
+936,10/29/2019,Delgado,Canada,In Store,Credit Card,Dell Laptop,Computers,1650,1,1650,2019,Oct,Tue
+937,10/29/2019,Cruz,Canada,Online,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2019,Oct,Tue
+938,10/29/2019,Bailey,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Tue
+939,10/28/2019,Dillard,Canada,Online,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2019,Oct,Mon
+940,10/28/2019,Montgomery,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Mon
+941,10/27/2019,Anderson,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Oct,Sun
+942,10/27/2019,Bond,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Sun
+943,10/26/2019,Raymond,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Sat
+944,10/26/2019,Acosta,Canada,In Store,Credit Card,Dell Laptop,Computers,1650,1,1650,2019,Oct,Sat
+945,10/25/2019,Alexander,Canada,In Store,Credit Card,Dell Laptop,Computers,1650,1,1650,2019,Oct,Fri
+946,10/25/2019,Roberson,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Fri
+947,10/24/2019,Mccarthy,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2019,Oct,Thu
+948,10/23/2019,Conley,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Wed
+949,10/17/2019,Parker,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Thu
+950,10/17/2019,Farrell,Canada,In Store,Cash,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Thu
+951,10/16/2019,Ingram,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Wed
+952,10/14/2019,Downs,Canada,In Store,Cash,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Mon
+953,10/14/2019,Vasquez,USA,Online,Credit Card,Wespor Women's Convertible Hiking Pants,Outdoors,139.9,1,139.9,2019,Oct,Mon
+954,10/13/2019,Nolan,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Sun
+955,10/13/2019,Knight,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Sun
+956,10/13/2019,Henderson,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Sun
+957,10/13/2019,Jones,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Sun
+958,10/12/2019,Davis,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Sat
+959,10/11/2019,Booker,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Fri
+960,10/11/2019,Duffy,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Fri
+961,10/11/2019,Nash,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Fri
+962,10/10/2019,Nixon,Canada,In Store,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Oct,Thu
+963,10/8/2019,Curry,Canada,In Store,Credit Card,Training Mask,Cardio Equipment,40.89,1,40.89,2019,Oct,Tue
+964,10/8/2019,Holmes,USA,Online,Debit Card,Boys' Team Digi Jammer,Swimwear,165,2,330,2019,Oct,Tue
+965,10/7/2019,Reid,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2019,Oct,Mon
+966,10/6/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2019,Oct,Sun
+967,10/5/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2019,Oct,Sat
+968,10/3/2019,Russo,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Thu
+969,10/2/2019,Maxwell,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Wed
+970,10/1/2019,Ayers,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Oct,Tue
+971,10/1/2019,Smith,Canada,Online,Credit Card,Titleist Pro V1 Golf Balls Yellow,Golf,64.99,4,259.96,2019,Oct,Tue
+972,9/30/2019,Graves,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Sep,Mon
+973,9/29/2019,Park,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Sep,Sun
+974,9/28/2019,Phelps,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Sep,Sat
+975,9/27/2019,Oneil,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Sep,Fri
+976,9/26/2019,Faulkner,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Sep,Thu
+977,9/25/2019,Montoya,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Sep,Wed
+978,9/24/2019,Morales,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Sep,Tue
+979,9/23/2019,Watkins,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Sep,Mon
+980,9/22/2019,Church,USA,Online,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2019,Sep,Sun
+981,9/22/2019,Kerr,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Sep,Sun
+982,9/21/2019,Nunez,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Sep,Sat
+983,9/18/2019,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2019,Sep,Wed
+984,9/11/2019,Price,Canada,In Store,Credit Card,Vigor Fitness Tracker Watch for Kids,Health,39.99,1,39.99,2019,Sep,Wed
+985,9/10/2019,Perez,Canada,In Store,Credit Card,Team Golf Tennessee Volunteers Putter Grip,Golf,52.99,1,52.99,2019,Sep,Tue
+986,9/9/2019,Mahoney,Canada,In Store,Credit Card,Glove It Women's Imperial Golf Glove,Golf,18.99,1,18.99,2019,Sep,Mon
+987,9/8/2019,Fischer,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Sep,Sun
+988,9/8/2019,Smith,USA,Online,Credit Card,Men's Free TR 5.0 TB Training Shoe,Footwear,85,5,425,2019,Sep,Sun
+989,9/7/2019,Shelton,Canada,In Store,Credit Card,ADG 3 Golf Shoes,Golf,165,1,165,2019,Sep,Sat
+990,9/6/2019,Smith,Canada,In Store,Credit Card,ADG 3 Golf Shoes,Golf,165,1,165,2019,Sep,Fri
+991,9/5/2019,Smith,Canada,In Store,Credit Card,Men's Deutschland Weltmeister Winners Bl,Soccer,30,1,30,2019,Sep,Thu
+992,9/4/2019,Jones,Canada,In Store,Credit Card,ADG 3 Golf Shoes,Golf,165,1,165,2019,Sep,Wed
+993,9/3/2019,Stanley,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Sep,Tue
+994,9/2/2019,Smith,Canada,In Store,Credit Card,ADG 3 Golf Shoes,Golf,165,1,165,2019,Sep,Mon
+995,9/1/2019,Andrade,Canada,In Store,Credit Card,ADG 3 Golf Shoes,Golf,165,1,165,2019,Sep,Sun
+996,8/31/2019,Hull,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sat
+997,8/30/2019,Campbell,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Fri
+998,8/29/2019,Farmer,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2019,Aug,Thu
+999,8/29/2019,David,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Thu
+1000,8/28/2019,Sherman,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Wed
+1001,8/28/2019,Nichols,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Wed
+1002,8/28/2019,Fischer,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Wed
+1003,8/27/2019,Schultz,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Tue
+1004,8/27/2019,Matthews,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Tue
+1005,8/27/2019,Banks,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Tue
+1006,8/27/2019,Rose,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Tue
+1007,8/26/2019,Lancaster,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Mon
+1008,8/26/2019,Smith,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Mon
+1009,8/26/2019,Simmons,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Aug,Mon
+1010,8/26/2019,Weeks,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Mon
+1011,8/26/2019,Good,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Mon
+1012,8/25/2019,Osborne,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Aug,Sun
+1013,8/25/2019,Paul,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Sun
+1014,8/25/2019,Trevino,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sun
+1015,8/25/2019,Clemons,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sun
+1016,8/25/2019,Harding,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sun
+1017,8/24/2019,Olsen,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sat
+1018,8/24/2019,Allen,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sat
+1019,8/24/2019,Ward,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Sat
+1020,8/23/2019,Farrell,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Fri
+1021,8/23/2019,Greer,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Fri
+1022,8/22/2019,Guerra,Canada,In Store,Cash,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Thu
+1023,8/22/2019,Leonard,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Aug,Thu
+1024,8/21/2019,Wong,Canada,In Store,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Wed
+1025,8/21/2019,Melton,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Aug,Wed
+1026,8/20/2019,Coffey,Canada,In Store,Cash,ADG 3 Golf Shoes,Golf,165,1,165,2019,Aug,Tue
+1027,8/20/2019,Fletcher,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Aug,Tue
+1028,8/19/2019,Young,Canada,In Store,Cash,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Mon
+1029,8/19/2019,Davis,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Aug,Mon
+1030,8/18/2019,Cantu,Canada,In Store,Credit Card,ADG 3 Golf Shoes,Golf,165,1,165,2019,Aug,Sun
+1031,8/18/2019,Delacruz,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2019,Aug,Sun
+1032,8/17/2019,Hendricks,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Aug,Sat
+1033,8/16/2019,Todd,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Aug,Fri
+1034,8/15/2019,Meyer,Canada,In Store,Cash,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2019,Aug,Thu
+1035,8/14/2019,Gonzalez,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Aug,Wed
+1036,8/11/2019,Gordon,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sun
+1037,8/10/2019,Nieves,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sat
+1038,8/9/2019,Gray,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Fri
+1039,8/8/2019,Hodge,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Thu
+1040,8/7/2019,George,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Wed
+1041,8/6/2019,Todd,Canada,In Store,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2019,Aug,Tue
+1042,8/6/2019,Moss,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Tue
+1043,8/5/2019,Duncan,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Mon
+1044,8/4/2019,Rodriguez,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,3,495,2019,Aug,Sun
+1045,8/4/2019,Morin,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sun
+1046,8/4/2019,Shepherd,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sun
+1047,8/3/2019,Cabrera,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Sat
+1048,8/2/2019,Crawford,Canada,Online,Credit Card,ALPHA Heart Rate Monitor/Sport Watch,Health,199,1,199,2019,Aug,Fri
+1049,8/2/2019,Mcdaniel,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Fri
+1050,8/1/2019,Church,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2019,Aug,Thu
+1051,8/1/2019,Meyer,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,1,65,2019,Aug,Thu
+1052,7/31/2019,Landry,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jul,Wed
+1053,7/31/2019,Wynn,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Wed
+1054,7/30/2019,Robles,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Tue
+1055,7/29/2019,Mcintosh,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Mon
+1056,7/28/2019,Fowler,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Sun
+1057,7/27/2019,Suarez,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Sat
+1058,7/26/2019,Herring,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Fri
+1059,7/25/2019,Hogan,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Thu
+1060,7/22/2019,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2019,Jul,Mon
+1061,7/22/2019,Weber,USA,Online,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2019,Jul,Mon
+1062,7/14/2019,Beach,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Sun
+1063,7/13/2019,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jul,Sat
+1064,7/6/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2019,Jul,Sat
+1065,7/6/2019,Bailey,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jul,Sat
+1066,7/6/2019,Fuentes,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jul,Sat
+1067,7/6/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jul,Sat
+1068,7/5/2019,Terry,Canada,Online,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jul,Fri
+1069,7/5/2019,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jul,Fri
+1070,7/5/2019,Fuentes,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jul,Fri
+1071,7/5/2019,Rodriguez,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jul,Fri
+1072,7/4/2019,Wynn,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2019,Jul,Thu
+1073,7/4/2019,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jul,Thu
+1074,7/2/2019,Scott,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2019,Jul,Tue
+1075,7/1/2019,Mccoy,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jul,Mon
+1076,7/1/2019,Benjamin,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jul,Mon
+1077,6/29/2019,Smith,USA,Online,Debit Card,Women's Pro Style Training Gloves,Boxing & MMA,44.99,4,179.96,2019,Jun,Sat
+1078,6/28/2019,Ross,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jun,Fri
+1079,6/28/2019,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jun,Fri
+1080,6/27/2019,Sparks,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jun,Thu
+1081,6/26/2019,Ramirez,Canada,In Store,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2019,Jun,Wed
+1082,6/25/2019,Torres,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2019,Jun,Tue
+1083,6/24/2019,Simmons,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2019,Jun,Mon
+1084,6/24/2019,Sosa,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jun,Mon
+1085,6/23/2019,Mosley,Canada,In Store,Credit Card,Dell Laptop,Computers,1650,1,1650,2019,Jun,Sun
+1086,6/17/2019,Langley,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Mon
+1087,6/16/2019,Lowe,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Sun
+1088,6/15/2019,Conley,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Sat
+1089,6/14/2019,Lynch,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Fri
+1090,6/13/2019,Ballard,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Thu
+1091,6/12/2019,Lott,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Wed
+1092,6/11/2019,Cervantes,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Tue
+1093,6/10/2019,Henry,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Mon
+1094,6/9/2019,Trevino,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Sun
+1095,6/8/2019,Lindsay,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Sat
+1096,6/7/2019,Knowles,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Fri
+1097,6/6/2019,Santana,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Thu
+1098,6/5/2019,Mcneil,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Wed
+1099,6/4/2019,Smith,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jun,Tue
+1100,6/4/2019,Navarro,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jun,Tue
+1101,5/31/2019,Hayes,Canada,In Store,Cash,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,May,Fri
+1102,5/27/2019,Harris,Canada,In Store,Cash,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,May,Mon
+1103,5/22/2019,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,May,Wed
+1104,5/22/2019,Carter,Canada,Online,Credit Card,Training Mask,Cardio Equipment,40.89,1,40.89,2019,May,Wed
+1105,5/21/2019,Smith,Canada,Online,Credit Card,Portable Impact Backboard Basketball Hoop,Basketball,157.95,1,157.95,2019,May,Tue
+1106,5/20/2019,Ellis,Canada,Online,Credit Card,Dell Laptop,Computers,1650,1,1650,2019,May,Mon
+1107,5/19/2019,Benton,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,May,Sun
+1108,5/18/2019,Rowe,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,May,Sat
+1109,5/17/2019,Irwin,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,May,Fri
+1110,5/16/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,May,Thu
+1111,5/11/2019,Stark,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,May,Sat
+1112,5/6/2019,Rogers,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,May,Mon
+1113,5/5/2019,Cannon,Canada,Online,Credit Card,Team Golf New England Patriots Putter Grip,Golf,52.99,1,52.99,2019,May,Sun
+1114,5/4/2019,Walker,Canada,In Store,Cash,Air Zoom Pegasus 37,Footwear,85,1,85,2019,May,Sat
+1115,5/4/2019,Byrd,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,May,Sat
+1116,5/2/2019,Smith,Canada,In Store,Debit Card,H9 Heart Rate Sensor,Health,79.99,5,399.95,2019,May,Thu
+1117,5/2/2019,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,May,Thu
+1118,5/1/2019,Bowman,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,May,Wed
+1119,4/26/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Apr,Fri
+1120,4/24/2019,Leblanc,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Apr,Wed
+1121,4/23/2019,Atkins,USA,Online,Credit Card,Cycling Jersey Men Summer Short Sleeve,Biking,27.97,1,27.97,2019,Apr,Tue
+1122,4/23/2019,Bridges,USA,Online,Credit Card,Cycling Jersey Men Summer Short Sleeve,Biking,27.97,1,27.97,2019,Apr,Tue
+1123,4/23/2019,Cotton,USA,Online,Credit Card,Cycling Jersey Men Summer Short Sleeve,Biking,27.97,1,27.97,2019,Apr,Tue
+1124,4/20/2019,Dawson,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Apr,Sat
+1125,4/15/2019,Olsen,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2019,Apr,Mon
+1126,4/13/2019,Smith,Canada,In Store,Cash,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Apr,Sat
+1127,4/13/2019,Ortega,Canada,Online,Credit Card,Dell Laptop,Computers,1650,1,1650,2019,Apr,Sat
+1128,4/12/2019,King,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Apr,Fri
+1129,4/11/2019,Allen,Canada,Online,Credit Card,Apexcam 4K 20MP WiFi Action Camera,Cameras ,99.98,1,99.98,2019,Apr,Thu
+1130,4/11/2019,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2019,Apr,Thu
+1131,4/9/2019,Lawrence,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Apr,Tue
+1132,4/7/2019,Huffman,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Apr,Sun
+1133,4/3/2019,Smith,Canada,In Store,Debit Card,Eagles Nest DryFly Rain Tarp,Outdoors,29.99,5,149.95,2019,Apr,Wed
+1134,4/2/2019,Todd,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2019,Apr,Tue
+1135,4/2/2019,Parrish,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Apr,Tue
+1136,4/1/2019,Hobbs,Canada,In Store,Credit Card,Smart watch ,Electronics,370,1,370,2019,Apr,Mon
+1137,3/31/2019,Cummings,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Sun
+1138,3/30/2019,Hudson,Canada,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Sat
+1139,3/29/2019,Terry,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Fri
+1140,3/28/2019,Mack,Canada,In Store,Debit Card,Taylormade Rocketballz Golf Balls,Golf,46.69,5,233.45,2019,Mar,Thu
+1141,3/28/2019,Roman,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Thu
+1142,3/27/2019,Taylor,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Wed
+1143,3/26/2019,Huff,Canada,In Store,Debit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Tue
+1144,3/25/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Mar,Mon
+1145,3/25/2019,Durham,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Mon
+1146,3/24/2019,Huffman,USA,Online,Debit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Sun
+1147,3/23/2019,Arnold,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Mar,Sat
+1148,3/19/2019,Bauer,USA,Online,Credit Card,Baby Einstein 4-in-1 Activity Gym,Baby ,69.99,1,69.99,2019,Mar,Tue
+1149,3/16/2019,Vega,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2019,Mar,Sat
+1150,3/7/2019,Day,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Mar,Thu
+1151,3/6/2019,Marquez,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2019,Mar,Wed
+1152,3/5/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Mar,Tue
+1153,3/3/2019,Phillips,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Mar,Sun
+1154,2/20/2019,Simon,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Feb,Wed
+1155,2/19/2019,Mejia,Canada,In Store,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2019,Feb,Tue
+1156,2/18/2019,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2019,Feb,Mon
+1157,2/11/2019,Combs,USA,Online,Credit Card,Baby Einstein 4-in-1 Activity Gym,Baby ,69.99,1,69.99,2019,Feb,Mon
+1158,2/7/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Feb,Thu
+1159,2/7/2019,Smith,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Feb,Thu
+1160,2/6/2019,Cain,Canada,In Store,Cash,Smart watch ,Electronics,370,1,370,2019,Feb,Wed
+1161,2/6/2019,Navarro,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Feb,Wed
+1162,2/5/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Feb,Tue
+1163,2/5/2019,Smith,Canada,In Store,Debit Card,Bridgestone e6 Straight Distance Balls,Golf,185,5,925,2019,Feb,Tue
+1164,2/2/2019,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Feb,Sat
+1165,2/2/2019,Lawson,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Feb,Sat
+1166,2/2/2019,Huffman,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2019,Feb,Sat
+1167,2/1/2019,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Feb,Fri
+1168,2/1/2019,Roberts,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Feb,Fri
+1169,2/1/2019,Adams,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Feb,Fri
+1170,2/1/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2019,Feb,Fri
+1171,1/31/2019,Harvey,Canada,In Store,Debit Card,Men's PFG Anchor Tough T-Shirt,Golf,30,5,150,2019,Jan,Thu
+1172,1/31/2019,Landry,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1173,1/31/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Thu
+1174,1/31/2019,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2019,Jan,Thu
+1175,1/31/2019,Foster,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2019,Jan,Thu
+1176,1/31/2019,Butler,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Thu
+1177,1/31/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Thu
+1178,1/30/2019,Smith,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Wed
+1179,1/30/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Wed
+1180,1/30/2019,Hunter,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2019,Jan,Wed
+1181,1/30/2019,Ramos,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Wed
+1182,1/30/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2019,Jan,Wed
+1183,1/29/2019,Lawson,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Tue
+1184,1/29/2019,Smith,Canada,Online,Credit Card,Power Tower Workout Pull Up & Dip Station,Strength Training,209.99,1,209.99,2019,Jan,Tue
+1185,1/29/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Tue
+1186,1/29/2019,Nelson,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Tue
+1187,1/29/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2019,Jan,Tue
+1188,1/29/2019,Hoover,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Tue
+1189,1/29/2019,Roach,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Tue
+1190,1/28/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Mon
+1191,1/28/2019,Ray,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Mon
+1192,1/28/2019,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Mon
+1193,1/28/2019,Harris,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Mon
+1194,1/28/2019,Johnson,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2019,Jan,Mon
+1195,1/28/2019,Whitehead,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Mon
+1196,1/27/2019,Berg,Canada,In Store,Debit Card,Youth Black/Red Away Match Jersey,Soccer,70,5,350,2019,Jan,Sun
+1197,1/27/2019,Smith,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Sun
+1198,1/27/2019,Cooley,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sun
+1199,1/27/2019,Maddox,Canada,In Store,Cash,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sun
+1200,1/27/2019,Flores,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Sun
+1201,1/27/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Sun
+1202,1/27/2019,King,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Sun
+1203,1/27/2019,Smith,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Sun
+1204,1/27/2019,Collins,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sun
+1205,1/27/2019,Rios,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2019,Jan,Sun
+1206,1/27/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sun
+1207,1/27/2019,Chung,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sun
+1208,1/26/2019,Bates,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Sat
+1209,1/26/2019,Levy,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Jan,Sat
+1210,1/26/2019,Copeland,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Sat
+1211,1/26/2019,Sharp,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Jan,Sat
+1212,1/26/2019,Singh,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sat
+1213,1/26/2019,Smith,Canada,In Store,Cash,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Sat
+1214,1/26/2019,Carlson,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sat
+1215,1/26/2019,Smith,Canada,In Store,Cash,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Sat
+1216,1/26/2019,Patrick,Canada,In Store,Cash,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Sat
+1217,1/26/2019,Guerra,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Jan,Sat
+1218,1/26/2019,Jones,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Jan,Sat
+1219,1/26/2019,Rodriguez,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Sat
+1220,1/26/2019,Burns,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sat
+1221,1/26/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Sat
+1222,1/26/2019,Morgan,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Sat
+1223,1/25/2019,Evans,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Fri
+1224,1/25/2019,Meadows,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Fri
+1225,1/25/2019,Osborne,Canada,In Store,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2019,Jan,Fri
+1226,1/25/2019,Colon,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Fri
+1227,1/25/2019,Ramirez,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Fri
+1228,1/25/2019,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Fri
+1229,1/25/2019,Sims,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Fri
+1230,1/25/2019,Harris,Mexico,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Fri
+1231,1/25/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Fri
+1232,1/25/2019,Atkinson,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Fri
+1233,1/25/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Fri
+1234,1/25/2019,Shannon,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Fri
+1235,1/25/2019,Franco,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Fri
+1236,1/25/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Fri
+1237,1/24/2019,Smith,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jan,Thu
+1238,1/24/2019,Weaver,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Thu
+1239,1/24/2019,Trujillo,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Thu
+1240,1/24/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1241,1/24/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1242,1/24/2019,Blackburn,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Thu
+1243,1/24/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Thu
+1244,1/24/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Thu
+1245,1/24/2019,Brown,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2019,Jan,Thu
+1246,1/24/2019,Sheppard,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Thu
+1247,1/24/2019,Brooks,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Thu
+1248,1/24/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Thu
+1249,1/24/2019,Smith,USA,Online,Debit Card,Defender Small Duffel Bag,Fitness Accessories,34.95,4,139.8,2019,Jan,Thu
+1250,1/24/2019,Olsen,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Thu
+1251,1/24/2019,Cole,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Thu
+1252,1/23/2019,Mercer,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jan,Wed
+1253,1/23/2019,Mercer,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Wed
+1254,1/23/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Wed
+1255,1/23/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2019,Jan,Wed
+1256,1/23/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Wed
+1257,1/23/2019,Mclaughlin,Canada,Online,Credit Card,Youth Black/Red Away Match Jersey,Soccer,70,5,350,2019,Jan,Wed
+1258,1/23/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Wed
+1259,1/23/2019,Pitts,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Wed
+1260,1/23/2019,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Wed
+1261,1/22/2019,Freeman,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Tue
+1262,1/22/2019,Potter,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Tue
+1263,1/22/2019,Brock,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Tue
+1264,1/22/2019,Buckley,Canada,In Store,Credit Card,Stamina in-Motion Elliptical Trainer,Basketball,189.75,1,189.75,2019,Jan,Tue
+1265,1/22/2019,Buckley,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Tue
+1266,1/22/2019,Buckley,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Tue
+1267,1/22/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Tue
+1268,1/22/2019,Smith,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,3,255,2019,Jan,Tue
+1269,1/22/2019,Smith,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Tue
+1270,1/22/2019,Mclaughlin,Canada,Online,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Tue
+1271,1/22/2019,Medina,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Tue
+1272,1/22/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Tue
+1273,1/22/2019,Mercer,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Tue
+1274,1/22/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Tue
+1275,1/21/2019,Martinez,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Mon
+1276,1/21/2019,Ward,Canada,In Store,Debit Card,Puma Golf Men's Flexlite Glove,Golf,14.99,5,74.95,2019,Jan,Mon
+1277,1/21/2019,Bush,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Mon
+1278,1/21/2019,Bryan,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Mon
+1279,1/21/2019,Mack,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Mon
+1280,1/21/2019,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Mon
+1281,1/21/2019,Melton,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Mon
+1282,1/21/2019,Vance,USA,Online,Credit Card,Women's Tempo Shorts,Apparel,30,5,150,2019,Jan,Mon
+1283,1/21/2019,Figueroa,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Mon
+1284,1/21/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Mon
+1285,1/21/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Mon
+1286,1/21/2019,Williamson,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Mon
+1287,1/21/2019,Frye,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Mon
+1288,1/21/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Mon
+1289,1/21/2019,Shaffer,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Mon
+1290,1/21/2019,Fletcher,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,2,130,2019,Jan,Mon
+1291,1/21/2019,Bond,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Mon
+1292,1/21/2019,Nielsen,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Mon
+1293,1/21/2019,Pope,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2019,Jan,Mon
+1294,1/20/2019,Huff,Canada,In Store,Credit Card,Adidas Sport Athletic Pullover Hooded,Apparel,22.74,1,22.74,2019,Jan,Sun
+1295,1/20/2019,Farrell,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sun
+1296,1/20/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sun
+1297,1/20/2019,Nelson,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Sun
+1298,1/20/2019,Krueger,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2019,Jan,Sun
+1299,1/20/2019,Fitzpatrick,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Sun
+1300,1/20/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Sun
+1301,1/20/2019,Smith,USA,Online,Debit Card,Merrell Women's Moab 2 Vent Hiking Shoe,Outdoors,185,2,370,2019,Jan,Sun
+1302,1/20/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sun
+1303,1/20/2019,Fletcher,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2019,Jan,Sun
+1304,1/19/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sat
+1305,1/19/2019,Austin,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Sat
+1306,1/19/2019,Sullivan,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Sat
+1307,1/19/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sat
+1308,1/19/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sat
+1309,1/19/2019,Larson,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Sat
+1310,1/19/2019,Sanchez,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jan,Sat
+1311,1/19/2019,Gilbert,Mexico,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jan,Sat
+1312,1/19/2019,Dixon,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Sat
+1313,1/19/2019,Guerrero,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Sat
+1314,1/19/2019,Sanchez,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sat
+1315,1/19/2019,Jones,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Sat
+1316,1/19/2019,Stone,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Sat
+1317,1/19/2019,Smith,USA,Online,Debit Card,Titleist Pro V1 High Numbers Personalized Gol,Golf,64.99,4,259.96,2019,Jan,Sat
+1318,1/19/2019,Brown,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Sat
+1319,1/19/2019,Brown,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Sat
+1320,1/19/2019,Sanders,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Sat
+1321,1/18/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Fri
+1322,1/18/2019,Meyer,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Fri
+1323,1/18/2019,Miller,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Fri
+1324,1/18/2019,Williams,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Fri
+1325,1/18/2019,Maddox,Canada,In Store,Debit Card,Men's Germany Black Crest Away Tee,Apparel,25,5,125,2019,Jan,Fri
+1326,1/18/2019,Mccoy,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Fri
+1327,1/18/2019,Blackwell,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,3,495,2019,Jan,Fri
+1328,1/18/2019,Sanchez,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2019,Jan,Fri
+1329,1/18/2019,Sanchez,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Fri
+1330,1/18/2019,Gilbert,Mexico,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jan,Fri
+1331,1/18/2019,Diaz,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Fri
+1332,1/18/2019,Stout,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,2,330,2019,Jan,Fri
+1333,1/18/2019,Hall,USA,Online,Debit Card,Team Golf Tennessee Volunteers Putter Grip,Golf,52.99,4,211.96,2019,Jan,Fri
+1334,1/18/2019,Alexander,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Fri
+1335,1/17/2019,Moreno,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1336,1/17/2019,Moreno,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Thu
+1337,1/17/2019,Soto,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Jan,Thu
+1338,1/17/2019,Williams,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Thu
+1339,1/17/2019,Terrell,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Thu
+1340,1/17/2019,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Thu
+1341,1/17/2019,Hammond,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1342,1/17/2019,Sanders,Canada,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jan,Thu
+1343,1/17/2019,Smith,Canada,Online,Credit Card,Glove It Women's Imperial Golf Glove,Golf,18.99,5,94.95,2019,Jan,Thu
+1344,1/17/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Thu
+1345,1/17/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Thu
+1346,1/17/2019,Robinson,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1347,1/17/2019,Shepherd,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Thu
+1348,1/17/2019,Shepherd,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Thu
+1349,1/17/2019,Lara,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Thu
+1350,1/16/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Wed
+1351,1/16/2019,Simon,Canada,In Store,Credit Card,Synergee Ab Roller Wheel,Strength Training,20.95,1,20.95,2019,Jan,Wed
+1352,1/16/2019,Bennett,Canada,In Store,Credit Card,Running Belt with Water Bottle,Accessories,29.99,1,29.99,2019,Jan,Wed
+1353,1/16/2019,Bennett,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Wed
+1354,1/16/2019,Ward,Canada,In Store,Debit Card,Youth Black/Red Away Match Jersey,Soccer,70,5,350,2019,Jan,Wed
+1355,1/16/2019,Garza,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Wed
+1356,1/16/2019,Smith,Canada,Online,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Wed
+1357,1/16/2019,Jacobs,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Wed
+1358,1/16/2019,Smith,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Wed
+1359,1/16/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Wed
+1360,1/16/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Wed
+1361,1/16/2019,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Wed
+1362,1/16/2019,Diaz,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Wed
+1363,1/15/2019,Smith,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Tue
+1364,1/15/2019,Smith,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jan,Tue
+1365,1/15/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Tue
+1366,1/15/2019,Smith,Canada,In Store,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,5,325,2019,Jan,Tue
+1367,1/15/2019,Johnston,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Tue
+1368,1/15/2019,Johnston,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Tue
+1369,1/15/2019,Smith,Canada,Online,Credit Card,Women's Ignite PIP VI Slide,Footwear,185,5,925,2019,Jan,Tue
+1370,1/15/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Tue
+1371,1/15/2019,Smith,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Tue
+1372,1/15/2019,Cline,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Tue
+1373,1/15/2019,Smith,USA,Online,Credit Card,Men's Tech II T-Shirt,Lacrosse,52.99,4,211.96,2019,Jan,Tue
+1374,1/15/2019,Sampson,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Tue
+1375,1/15/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Tue
+1376,1/15/2019,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Tue
+1377,1/15/2019,Palmer,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Tue
+1378,1/14/2019,Juarez,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Mon
+1379,1/14/2019,Smith,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Mon
+1380,1/14/2019,Gallegos,Canada,In Store,Debit Card,ADG 3 Golf Shoes,Golf,165,5,825,2019,Jan,Mon
+1381,1/14/2019,Smith,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Mon
+1382,1/14/2019,Hickman,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Mon
+1383,1/14/2019,Smith,USA,Online,Credit Card,Kids' Grade School KD VI Basketball Shoe,Basketball,85,4,340,2019,Jan,Mon
+1384,1/14/2019,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Mon
+1385,1/14/2019,Walters,USA,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Mon
+1386,1/14/2019,Summers,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Mon
+1387,1/14/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Mon
+1388,1/13/2019,Frazier,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sun
+1389,1/13/2019,Frazier,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sun
+1390,1/13/2019,Frazier,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sun
+1391,1/13/2019,Smith,Canada,In Store,Debit Card,Taylormade Rocketballz Golf Balls,Golf,46.69,5,233.45,2019,Jan,Sun
+1392,1/13/2019,Stokes,Canada,In Store,Debit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Sun
+1393,1/13/2019,Stokes,Canada,In Store,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sun
+1394,1/13/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sun
+1395,1/13/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Sun
+1396,1/13/2019,Kent,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,5,473.75,2019,Jan,Sun
+1397,1/13/2019,Smith,USA,Online,Debit Card,Training Mask,Cardio Equipment,40.89,4,163.56,2019,Jan,Sun
+1398,1/13/2019,Kim,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2019,Jan,Sun
+1399,1/13/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Sun
+1400,1/13/2019,Shelton,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Sun
+1401,1/13/2019,Shelton,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Sun
+1402,1/13/2019,Smith,USA,Online,Debit Card,Air Zoom Pegasus 37,Footwear,85,4,340,2019,Jan,Sun
+1403,1/12/2019,Todd,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Jan,Sat
+1404,1/12/2019,Smith,Canada,In Store,Debit Card,T3 Boxing Gloves M/W,Boxing & MMA,179,5,895,2019,Jan,Sat
+1405,1/12/2019,Smith,USA,Online,Debit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Sat
+1406,1/12/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Sat
+1407,1/11/2019,Hays,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Fri
+1408,1/11/2019,Castaneda,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Fri
+1409,1/11/2019,Kelly,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Fri
+1410,1/11/2019,Meyer,Canada,In Store,Credit Card,Sevylor Coleman 2-Person Fishing Kayak,Fishing,460.58,1,460.58,2019,Jan,Fri
+1411,1/11/2019,West,Canada,Online,Credit Card,T3 Boxing Gloves M/W,Boxing & MMA,179,1,179,2019,Jan,Fri
+1412,1/11/2019,Smith,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Fri
+1413,1/11/2019,Ellison,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Fri
+1414,1/11/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Fri
+1415,1/11/2019,Meadows,USA,Online,Debit Card,ADG 3 Golf Shoes,Golf,165,4,660,2019,Jan,Fri
+1416,1/10/2019,Green,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1417,1/10/2019,Young,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2019,Jan,Thu
+1418,1/10/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1419,1/10/2019,Smith,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Thu
+1420,1/10/2019,Warner,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Thu
+1421,1/10/2019,Garner,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,5,425,2019,Jan,Thu
+1422,1/9/2019,Smith,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Wed
+1423,1/9/2019,Smith,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Wed
+1424,1/8/2019,Jacobs,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Tue
+1425,1/8/2019,Farrell,Canada,In Store,Credit Card,Air Zoom Pegasus 37,Footwear,85,1,85,2019,Jan,Tue
+1426,1/7/2019,Sanders,USA,Online,Debit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2019,Jan,Mon
+1427,1/6/2019,Harper,Canada,In Store,Credit Card,"Thin Sports Headband, 5 Pcs",Apparel,9.59,1,9.59,2019,Jan,Sun
+1428,1/6/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sun
+1429,1/5/2019,Smith,Canada,In Store,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2019,Jan,Sat
+1430,1/4/2019,Mckinney,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jan,Fri
+1431,1/3/2019,Long,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Thu
+1432,1/3/2019,Hyde,Canada,In Store,Credit Card,GoPro MAX — Waterproof 360,Cameras ,669.99,1,669.99,2019,Jan,Thu
+1433,1/3/2019,Finch,Canada,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jan,Thu
+1434,1/2/2019,Paul,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2019,Jan,Wed
+1435,1/2/2019,Holt,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jan,Wed
+1436,1/1/2019,Vargas,USA,Online,Credit Card,Smart watch ,Electronics,370,1,370,2019,Jan,Tue
+1437,1/1/2019,Smith,USA,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2019,Jan,Tue
+1438,1/4/2021,Gonzalez,Mexico,Online,Credit Card,Team Golf Texas Longhorns Putter Grip,Golf,52.99,4,211.96,2021,Jan,Mon
+1439,1/3/2021,Morales,Mexico,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2021,Jan,Sun
+1440,1/2/2021,Suarez,Mexico,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,2,189.5,2021,Jan,Sat
+1441,1/1/2021,Gamboa,Mexico,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,5,825,2021,Jan,Fri
+1442,1/1/2021,Sanchez,Mexico,Online,Credit Card,Taylormade Rocketballz Golf Balls,Golf,46.69,2,93.38,2021,Jan,Fri
+1443,1/14/2021,Solorzano,Mexico,In Store,Debit Card,Women's Tempo Shorts,Apparel,30,5,150,2021,Jan,Thu
+1444,1/14/2021,Cuevas,Mexico,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2021,Jan,Thu
+1445,1/15/2021,Correa,Mexico,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2021,Jan,Fri
+1446,1/16/2021,Whitney,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2021,Jan,Sat
+1447,1/17/2021,Jonas,USA,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2021,Jan,Sun
+1448,1/18/2021,Lockley,USA,Online,Credit Card,Titleist Pro V1 Golf Balls Yellow,Golf,64.99,4,259.96,2021,Jan,Mon
+1449,1/13/2021,Chan,Canada,In Store,Credit Card,Schwinn Comfort Bike Seat,Biking,80,1,80,2021,Jan,Wed
+1450,1/13/2021,Beers,Canada,In Store,Credit Card,Women's Ignite PIP VI Slide,Footwear,185,5,925,2021,Jan,Wed
+1451,1/13/2021,Dean,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,4,260,2021,Jan,Wed
+1452,1/13/2021,Stanley,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2021,Jan,Wed
+1453,1/13/2021,Correa,Mexico,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2021,Jan,Wed
+1454,1/13/2021,Chen,Canada,Online,Credit Card,ADG 3 Golf Shoes,Golf,165,2,330,2021,Jan,Wed
+1455,1/13/2021,Burns,USA,Online,Credit Card,Air Zoom Pegasus 37,Footwear,85,2,170,2021,Jan,Wed
+1456,1/12/2021,Wang,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2021,Jan,Tue
+1457,1/13/2021,Van Basten,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2021,Jan,Wed
+1458,1/14/2021,DeBeers,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2021,Jan,Thu
+1459,1/15/2021,Qayum,Canada,Online,Credit Card,Dri-FIT Victory Golf Polo,Apparel,65,3,195,2021,Jan,Fri
+1460,1/16/2021,Osbourne,USA,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,4,379,2021,Jan,Sat
+1461,1/10/2021,Iommi,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,3,284.25,2021,Jan,Sun
+1462,1/10/2021,Rhodes,Canada,Online,Credit Card,Mercurial Vapor 13 Elite FG,Soccer,94.75,1,94.75,2021,Jan,Sun
+1463,1/10/2021,Dempsey,Canada,Online,Credit Card,Mercurial Vapor 12 Academy Cleats,Soccer,133.37,1,133.37,2021,Jan,Sun
